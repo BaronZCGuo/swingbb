@@ -1,3 +1,8 @@
 spring:
   application:
     name: swingbb
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:swingbb}?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&characterEncoding=utf8
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:rootroot}
+    driver-class-name: com.mysql.cj.jdbc.Driver
